@@ -4,7 +4,7 @@ Hold Fn, talk, let go. Your words appear at the cursor in Mail, Slack, Terminal 
 
 **[Download the latest Mac beta](https://getreverb.app/app?download=mac&utm_source=github&utm_campaign=readme)** · [All releases and checksums](https://github.com/cennixAI/reverb-downloads/releases) · [Website](https://getreverb.app/?utm_source=github&utm_campaign=readme)
 
-Current version: **[0.1.21 beta](https://github.com/cennixAI/reverb-downloads/releases/tag/v0.1.21-beta)** for Mac.
+Current version: **[0.1.22 beta](https://github.com/cennixAI/reverb-downloads/releases/tag/v0.1.22-beta)** for Mac.
 
 - **Free.** Local dictation has no word limit, account or API key.
 - **Private.** In Private mode, the default, speech is recognized on your Mac and audio is never uploaded.
